@@ -1,0 +1,32 @@
+{
+  "author": "whiteholic-beep",
+  "description": "Rowan Trade on HSK \u2014 AI agent for automated paper trading on HSKSwap (HSK Chain testnet). HSK Chain Horizon Seoul hackathon, Track 1: AI Agent Trading.",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.9",
+    "@nomicfoundation/hardhat-ethers": "^3.0.9",
+    "@nomicfoundation/hardhat-network-helpers": "^1.0.4",
+    "@openzeppelin/contracts": "^5.6.1",
+    "chai": "^4.5.0",
+    "ethers": "^6.17.0",
+    "hardhat": "^2.26.3"
+  },
+  "keywords": [
+    "hsk",
+    "hashkey",
+    "hskswap",
+    "ai-agent",
+    "trading"
+  ],
+  "license": "MIT",
+  "main": "index.js",
+  "name": "rowan-trade-hsk",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "deploy:testnet": "npx hardhat run scripts/deploy.js --network hskTestnet",
+    "engine:test": "node --test test/paper-engine.test.mjs",
+    "prices": "node scripts/price-feed.mjs",
+    "test": "npx hardhat test",
+    "deploy:mainnet": "npx hardhat run scripts/deploy-mainnet.js --network hskMainnet"
+  },
+  "version": "1.0.0"
+}

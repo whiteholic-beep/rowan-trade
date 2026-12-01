@@ -1,0 +1,10 @@
+{
+  "network": "hskMainnet",
+  "chainId": 177,
+  "contract": "RowanTrade",
+  "address": "0x6BC2B406d61CAcE26826c9E4C8F3cd7024Dda358",
+  "deployer": "0x2c4739cf4EFad9f356f85426eEDE0Ae1170996FF",
+  "txHash": "0x7f4dc48b0b2f869d22b3ec05e1d1645b18a61d77083d5f305e8c8ab2706c07b1",
+  "gasUsed": "932995",
+  "deployedAt": "2026-12-01T15:41:43.172Z"
+}

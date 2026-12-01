@@ -1,0 +1,9 @@
+{
+  "network": "hskTestnet",
+  "chainId": 133,
+  "contract": "RowanTrade",
+  "address": "0x6BC2B406d61CAcE26826c9E4C8F3cd7024Dda358",
+  "deployer": "0x2c4739cf4EFad9f356f85426eEDE0Ae1170996FF",
+  "txHash": "0xd952acb223943d01db0164ab2aca55a8fa5fe4e3dec9c60326d0d4dffeb6da9d",
+  "deployedAt": "2026-11-23T04:37:17.953Z"
+}

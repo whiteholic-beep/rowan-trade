@@ -1,0 +1,27 @@
+{
+  "contract": "0x6BC2B406d61CAcE26826c9E4C8F3cd7024Dda358",
+  "deployer": "0x2c4739cf4EFad9f356f85426eEDE0Ae1170996FF",
+  "network": "hskMainnet",
+  "checkInTx": "0x409c6fcfa99eb05d77c27fd11229a74c391b5f7955af4f2a42e1dd677182927d",
+  "streak": "1",
+  "totalCheckIns": "1",
+  "openPositionTx": "0xb6f44be626363cdf69dcc89627831f1eee6ba1c25aba9fa811ace9b26eba1132",
+  "positionId": "0",
+  "openPosition": {
+    "id": "0",
+    "symbol": "NVDA",
+    "entryPrice": "15750000000",
+    "sizeBps": "1000",
+    "stopLossBps": "2000",
+    "takeProfitBps": "5000",
+    "open": true
+  },
+  "closePositionTx": "0xb6fd84c149ad9bfddebeead7f04d4e1b5fefc0eb42783c2824b4d033559ee7cc",
+  "closedPosition": {
+    "open": false,
+    "exitPrice": "16000000000",
+    "closeReason": "0",
+    "pnlBps": "158"
+  },
+  "openPositionsAfter": []
+}
